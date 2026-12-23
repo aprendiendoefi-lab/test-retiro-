@@ -1,4 +1,4 @@
-       <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -219,6 +219,17 @@
     .btn-outline:hover {
       background: #f1f5f9;
       border-color: #cbd5e1;
+    }
+
+    .btn-download {
+      background: #fef08a;
+      color: #0f2942;
+      margin-top: 10px;
+      width: 100%;
+    }
+
+    .btn-download:hover {
+      background: #fde047;
     }
 
     .btn-full {
@@ -514,14 +525,14 @@
     }
 
     .form-status {
-      padding: 12px 14px;
+      padding: 14px 16px;
       border-radius: 10px;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 600;
     }
 
     .form-status.ok {
-      background: rgba(16, 185, 129, 0.2);
+      background: rgba(16, 185, 129, 0.22);
       border: 1px solid #34d399;
       color: #ecfdf5;
     }
@@ -724,7 +735,7 @@
             <span>Acepto recibir mi recurso gratuito, consejos de educación financiera y recomendaciones de herramientas por correo electrónico. Puedo cancelar mi suscripción en cualquier momento.</span>
           </label>
           <button type="submit" id="lead-submit" class="btn btn-primary">
-            Enviar mi recurso gratuito
+            Desbloquear y descargar mi PDF gratis
           </button>
           <div id="form-status" class="form-status hidden"></div>
         </form>
@@ -791,10 +802,14 @@
       storeUrl: "https://ko-fi.com/apefi",
 
       // Endpoint para recibir los correos (ej. Formspree: "https://formspree.io/f/tu-codigo")
-      // Si lo dejas vacío "", el formulario funcionará en modo demostración local.
+      // Si lo dejas vacío "", el formulario igual desbloqueará el PDF en modo demostración.
       formEndpoint: "",
 
-      // Enlaces a tus productos propios (puedes poner enlaces directos de Ko-fi o Amazon KDP)
+      // Nombre o URL del PDF gratuito que se descargará automáticamente al enviar el formulario.
+      // Sube este archivo PDF al mismo repositorio de GitHub que index.html.
+      pdfDownloadUrl: "5-errores-silenciosos-jubilacion-apefi.pdf",
+
+      // Enlaces a tus productos propios (Ko-fi o Amazon KDP)
       ownProducts: {
         nivel1: "https://ko-fi.com/apefi", // La Ilusión del Salario + Simulador de Presupuesto y Deudas
         nivel2: "https://ko-fi.com/apefi", // Libro Ahorro e Inversión Inteligente
@@ -803,27 +818,27 @@
       },
 
       // Enlaces de afiliado de Hotmart (pega aquí tus HotLinks cuando los tengas listos)
-      // Si dejas "" (vacío), la tarjeta de Hotmart se ocultará automáticamente hasta que agregues el enlace.
+      // Si dejas "" (vacío), la tarjeta de Hotmart se ocultará automáticamente.
       hotmartProducts: {
         nivel1: {
           title: "Guía de Hábitos y Control de Gastos",
           desc: "Complemento ideal para eliminar fugas de dinero y construir el hábito del ahorro desde cero.",
-          url: "https://ko-fi.com/apefi" // <-- Reemplaza por tu HotLink de Hotmart
+          url: "https://ko-fi.com/apefi"
         },
         nivel2: {
           title: "Interés Compuesto e Inversión para Principiantes",
           desc: "Aprende cómo hacer que pequeños aportes mensuales superen a la inflación en el largo plazo.",
-          url: "https://ko-fi.com/apefi" // <-- Reemplaza por tu HotLink de Hotmart
+          url: "https://ko-fi.com/apefi"
         },
         nivel3: {
           title: "Estrategias con ETFs y Fondos Indexados",
           desc: "Profundiza en cómo estructurar una cartera diversificada enfocada en tu futuro retiro.",
-          url: "https://ko-fi.com/apefi" // <-- Reemplaza por tu HotLink de Hotmart
+          url: "https://ko-fi.com/apefi"
         },
         nivel4: {
           title: "Diversificación Patrimonial y Rentas",
           desc: "Material avanzado para fortalecer tu patrimonio y crear múltiples fuentes de ingreso pasivo.",
-          url: "https://ko-fi.com/apefi" // <-- Reemplaza por tu HotLink de Hotmart
+          url: "https://ko-fi.com/apefi"
         }
       }
     };
@@ -942,8 +957,8 @@
           "Detén las fugas de dinero y traza un plan matemático para liquidar tus deudas más caras.",
           "Construye un primer fondo de emergencia básico para evitar endeudarte ante cualquier imprevisto."
         ],
-        leadTitle: "Descarga Gratis: Cómo liberar tu primer 10% de ahorro con la regla 80/10/10",
-        leadDesc: "Te enviaremos una guía práctica paso a paso para ordenar tu salario sin sentir que vives restringido.",
+        leadTitle: "Descarga Gratis: Los 5 errores silenciosos que destruyen tu jubilación (PDF)",
+        leadDesc: "Déjanos tu correo para desbloquear y descargar de inmediato este checklist práctico y empezar a ordenar tu futuro.",
         ownTitle: "La Ilusión del Salario + Simuladores de Presupuesto y Deudas",
         ownDesc: "Empieza por entender por qué el sueldo no alcanza y usa herramientas prácticas en Excel para ordenar tus gastos y salir de deudas."
       },
@@ -959,12 +974,12 @@
         actions: [
           "Calcula el impacto real de la inflación sobre tus gastos actuales a 15 o 20 años.",
           "Separa tu fondo de emergencia de tu capital destinado al crecimiento de largo plazo.",
-          "Aprende los fundamentos de inversión segura y diversificada para dar el salto de ahorrador a inversionista."
+          "Aprende los fundamentos de inversión diversificada para dar el salto de ahorrador a inversionista."
         ],
-        leadTitle: "Descarga Gratis: Los 5 errores silenciosos que destruyen tu jubilación",
-        leadDesc: "Recibe este checklist práctico en tu correo y corrige hoy los fallos que más dinero cuestan en el largo plazo.",
+        leadTitle: "Descarga Gratis: Los 5 errores silenciosos que destruyen tu jubilación (PDF)",
+        leadDesc: "Déjanos tu correo para desbloquear y descargar de inmediato este checklist práctico y corregir hoy los fallos que más dinero cuestan.",
         ownTitle: "Libro: Ahorro e Inversión Inteligente",
-        ownDesc: "Tu guía paso a paso para hacer crecer tu dinero minimizando la exposición al riesgo y construir un plan sólido para tu futuro."
+        ownDesc: "Tu guía paso a paso para hacer crecer tu dinero gestionando el riesgo con criterio y construir un plan sólido para tu futuro."
       },
       {
         key: "nivel3",
@@ -980,8 +995,8 @@
           "Optimiza tus vehículos de inversión según tu perfil de riesgo y horizonte temporal.",
           "Proyecta la eliminación total de cualquier deuda pendiente antes de tu edad de jubilación."
         ],
-        leadTitle: "Descarga Gratis: Guía para calcular tu brecha de retiro en 5 minutos",
-        leadDesc: "Recibe el método práctico para saber exactamente cuánto capital necesitas acumular y cómo ajustar tu plan.",
+        leadTitle: "Descarga Gratis: Los 5 errores silenciosos que destruyen tu jubilación (PDF)",
+        leadDesc: "Déjanos tu correo para descargar de inmediato la guía práctica con la tabla de inflación y el plan de acción de 30 días.",
         ownTitle: "Sistema Integral APEFI: Ahorro e Inversión Inteligente (Excel)",
         ownDesc: "Centraliza tu presupuesto, metas de ahorro y proyecciones de inversión en una sola herramienta automatizada."
       },
@@ -999,8 +1014,8 @@
           "Evalúa estrategias para consolidar múltiples fuentes de ingreso pasivo de cara a tu retiro.",
           "Mantente actualizado sobre ciclos económicos, tasas de interés e inflación para proteger tu capital."
         ],
-        leadTitle: "Únete al Boletín Estratégico de Economía y Finanzas APEFI",
-        leadDesc: "Recibe análisis prácticos, nuevas calculadoras y herramientas avanzadas para fortalecer tu planificación patrimonial.",
+        leadTitle: "Descarga Gratis: Checklist Estratégico para Proteger tu Jubilación (PDF)",
+        leadDesc: "Únete a nuestra comunidad de educación financiera y descarga de inmediato el PDF práctico con el plan de blindaje.",
         ownTitle: "Sistema Integral APEFI + Catálogo Avanzado",
         ownDesc: "Potencia tu seguimiento financiero y accede a nuestras herramientas profesionales diseñadas para estrategas del ahorro y la inversión."
       }
@@ -1011,7 +1026,7 @@
        ========================================================================= */
     let currentIndex = 0;
     let shuffledQuestions = [];
-    let userAnswers = []; // Guarda el índice de la opción seleccionada en cada pregunta barajada
+    let userAnswers = [];
     let lastScore = 0;
     let lastProfile = null;
 
@@ -1111,8 +1126,7 @@
       screenQuiz.classList.add("hidden");
       screenResult.classList.remove("hidden");
 
-      // Animar anillo de puntaje
-      const circumference = 2 * Math.PI * 64; // 402.12
+      const circumference = 2 * Math.PI * 64;
       const circle = document.getElementById("score-circle");
       circle.style.stroke = profile.color;
       circle.style.strokeDashoffset = circumference;
@@ -1122,7 +1136,6 @@
         circle.style.strokeDashoffset = offset;
       }, 80);
 
-      // Animar contador numérico
       const scoreEl = document.getElementById("score-number");
       let current = 0;
       const step = Math.max(1, Math.ceil(score / 30));
@@ -1135,7 +1148,6 @@
         scoreEl.textContent = current;
       }, 22);
 
-      // Datos del perfil
       const badge = document.getElementById("profile-badge");
       badge.textContent = profile.badge;
       badge.style.background = profile.badgeBg;
@@ -1152,13 +1164,11 @@
         actionList.appendChild(li);
       });
 
-      // Captura de correo personalizada
       document.getElementById("lead-title").textContent = profile.leadTitle;
       document.getElementById("lead-desc").textContent = profile.leadDesc;
       document.getElementById("form-status").classList.add("hidden");
       document.getElementById("lead-form").reset();
 
-      // Productos recomendados (Propio + Hotmart)
       document.getElementById("own-product-title").textContent = profile.ownTitle;
       document.getElementById("own-product-desc").textContent = profile.ownDesc;
       document.getElementById("own-product-link").href = CONFIG.ownProducts[profile.key] || CONFIG.storeUrl;
@@ -1174,7 +1184,6 @@
         hotmartCard.classList.add("hidden");
       }
 
-      // Botón WhatsApp
       const pageUrl = window.location.href;
       const waText = encodeURIComponent(
         `Acabo de hacer el Test de Realidad para el Retiro de APEFI y obtuve ${score}/100 (${profile.title}). Hazlo gratis aquí: ${pageUrl}`
@@ -1182,6 +1191,16 @@
       document.getElementById("btn-share-wa").href = `https://wa.me/?text=${waText}`;
 
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function triggerPdfDownload(url) {
+      if (!url) return;
+      const a = document.createElement("a");
+      a.href = url;
+      a.setAttribute("download", url.split("/").pop() || "recurso-apefi.pdf");
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
     }
 
     // Eventos de navegación
@@ -1218,7 +1237,7 @@
       }
     });
 
-    // Envío del formulario de captura de correo
+    // Envío del formulario + descarga automática del PDF
     document.getElementById("lead-form").addEventListener("submit", async (e) => {
       e.preventDefault();
       const name = document.getElementById("lead-name").value.trim();
@@ -1230,7 +1249,7 @@
       if (!name || !email || !consent) return;
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "Enviando...";
+      submitBtn.textContent = "Procesando...";
 
       const payload = {
         nombre: name,
@@ -1249,22 +1268,27 @@
           });
 
           if (!response.ok) throw new Error("Error de servidor");
-          statusBox.className = "form-status ok";
-          statusBox.textContent = `¡Listo, ${name}! Registramos tu solicitud y te enviaremos tu recurso gratuito para el perfil "${payload.perfil}".`;
-        } else {
-          // Modo local mientras se conecta Formspree/Brevo
-          statusBox.className = "form-status ok";
-          statusBox.textContent = `¡Gracias, ${name}! Tu solicitud quedó registrada. Revisa tu bandeja de entrada pronto para recibir tu recurso gratuito.`;
         }
+
+        statusBox.className = "form-status ok";
+        statusBox.innerHTML = `
+          <div>¡Listo, ${name}! Tu descarga gratuita debería comenzar automáticamente. Si no inicia, haz clic en el botón de abajo:</div>
+          <a href="${CONFIG.pdfDownloadUrl}" download class="btn btn-download">
+            ⬇️ Descargar PDF Gratis ahora
+          </a>
+        `;
         statusBox.classList.remove("hidden");
         document.getElementById("lead-form").reset();
+
+        // Inicia descarga automática
+        triggerPdfDownload(CONFIG.pdfDownloadUrl);
       } catch (err) {
         statusBox.className = "form-status err";
         statusBox.textContent = "Hubo un problema al enviar tu correo. Inténtalo nuevamente o escríbenos a aprendiendo.efi@gmail.com.";
         statusBox.classList.remove("hidden");
       } finally {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Enviar mi recurso gratuito";
+        submitBtn.textContent = "Desbloquear y descargar mi PDF gratis";
       }
     });
   </script>
